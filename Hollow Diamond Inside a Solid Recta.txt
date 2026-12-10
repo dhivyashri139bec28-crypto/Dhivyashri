@@ -1,0 +1,51 @@
+ Hollow Diamond Inside a Solid Rectangle (hollow_diamond_rect.c)
+
+Output (for n = 4):
+Enter size: 4
+********
+***  ***
+**    **
+*      *
+*      *
+**    **
+***  ***
+********
+====================================================
+#include <stdio.h>
+
+int main() {
+    int n, i, j, s;
+    printf("Enter size: ");
+    scanf("%d", &n);
+
+    // Upper half
+    for (i = n; i >= 1; i--) {
+        for (j = 1; j <= i; j++) {
+            printf("*");
+        }
+        for (s = 1; s <= 2 * (n - i); s++) {
+            printf(" ");
+        }
+        for (j = 1; j <= i; j++) {
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    // Lower half
+    for (i = 1; i <= n; i++) {
+        for (j = 1; j <= i; j++) {
+            printf("*");
+        }
+        for (s = 1; s <= 2 * (n - i); s++) {
+            printf(" ");
+        }
+        for (j = 1; j <= i; j++) {
+            printf("*");
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+====================================================
