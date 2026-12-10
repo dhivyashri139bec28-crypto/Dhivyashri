@@ -1,0 +1,31 @@
+2. Adam Number
+
+A number whose square, when reversed, is equal to the square of the reversed number (e.g., 12² = 144, reversed is 441, and 21² = 441).
+num = int(input("Enter a number: "))
+
+# Reverse the original number
+temp = num
+rev_num = 0
+while temp > 0:
+    rev_num = rev_num * 10 + (temp % 10)
+    temp //= 10
+
+# Square both and reverse the square of original
+sq_num = num ** 2
+sq_rev = rev_num ** 2
+
+rev_sq_num = 0
+while sq_num > 0:
+    rev_sq_num = rev_sq_num * 10 + (sq_num % 10)
+    sq_num //= 10
+
+if rev_sq_num == sq_rev:
+    print("Adam Number")
+else:
+    print("Not an Adam Number")
+output:
+Enter a number: 12
+Adam Number
+
+Enter a number: 14
+Not an Adam Number
