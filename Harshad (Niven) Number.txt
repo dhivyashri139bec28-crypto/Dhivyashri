@@ -1,0 +1,20 @@
+Harshad (Niven) Number
+num = int(input("Enter a number: "))
+temp = num
+digit_sum = 0
+
+while temp > 0:
+    digit_sum += temp % 10
+    temp //= 10
+
+if digit_sum != 0 and num % digit_sum == 0:
+    print("Harshad Number")
+else:
+    print("Not a Harshad Number")
+
+output:
+Enter a number: 18
+Harshad Number
+
+Enter a number: 19
+Not a Harshad Number
