@@ -1,0 +1,26 @@
+. Happy Number
+num = int(input("Enter a number: "))
+temp = num
+seen = []
+
+while temp != 1 and temp not in seen:
+    seen.append(temp)
+    sq_sum = 0
+    while temp > 0:
+        digit = temp % 10
+        sq_sum += digit ** 2
+        temp //= 10
+    temp = sq_sum
+
+if temp == 1:
+    print("Happy Number")
+else:
+    print("Not a Happy Number")
+
+output:
+
+Enter a number: 19
+Happy Number
+
+Enter a number: 20
+Not a Happy Number
