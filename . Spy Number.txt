@@ -1,0 +1,22 @@
+. Spy Number
+num = int(input("Enter a number: "))
+temp = num
+digit_sum = 0
+digit_prod = 1
+
+while temp > 0:
+    digit = temp % 10
+    digit_sum += digit
+    digit_prod *= digit
+    temp //= 10
+
+if digit_sum == digit_prod:
+    print("Spy Number")
+else:
+    print("Not a Spy Number")
+output:
+Enter a number: 145
+Strong Number
+
+Enter a number: 120
+Not a Strong Number
