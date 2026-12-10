@@ -1,0 +1,21 @@
+Magic Number
+num = int(input("Enter a number: "))
+temp = num
+
+while temp > 9:
+    digit_sum = 0
+    while temp > 0:
+        digit_sum += temp % 10
+        temp //= 10
+    temp = digit_sum
+
+if temp == 1:
+    print("Magic Number")
+else:
+    print("Not a Magic Number")
+output:
+Enter a number: 1729
+Magic Number
+
+Enter a number: 1234
+Not a Magic Number
